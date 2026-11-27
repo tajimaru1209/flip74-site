@@ -83,4 +83,4 @@ ol.steps li:nth-child(n+2)::before { color: var(--paper); }
 .flap span::after { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 2px; background: rgba(0,0,0,.7); }
 .flap .gap { background: none; box-shadow: none; min-width: 8px; }
 .flap .gap::after { display: none; }
-@media (max-width: 480px) { .flap span { min-width: 30px; height: 40px; font-size: 25px; } }
+@media (max-width: 480px) { .flap { gap: 3px; flex-wrap: wrap; } .flap span { min-width: 21px; height: 32px; padding: 0 3px; font-size: 19px; border-radius: 5px; } .flap .gap { min-width: 4px; } }
